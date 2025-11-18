@@ -1,0 +1,5 @@
+src/
+configs/
+scripts/
+docs/
+data/   （空目录文件可能需要添加 .gitkeep）
